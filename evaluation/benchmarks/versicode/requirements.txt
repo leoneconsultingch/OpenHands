@@ -89,11 +89,11 @@ outlines==0.1.11
 outlines_core==0.1.26
 packaging==25.0
 partial-json-parser==0.2.1.1.post5
-pillow==11.2.1
+pillow==12.1.1
 prometheus-fastapi-instrumentator==7.1.0
 prometheus_client==0.21.1
 propcache==0.3.1
-protobuf==4.25.6
+protobuf==5.29.6
 psutil==7.0.0
 py-cpuinfo==9.0.0
 pycountry==24.6.1
@@ -108,7 +108,7 @@ pyzmq==26.4.0
 ray==2.43.0
 referencing==0.36.2
 regex==2024.11.6
-requests==2.32.3
+requests==2.33.0
 rich==14.0.0
 rich-toolkit==0.14.1
 rpds-py==0.24.0
