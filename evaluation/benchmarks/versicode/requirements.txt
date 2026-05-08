@@ -89,7 +89,7 @@ outlines==0.1.11
 outlines_core==0.1.26
 packaging==25.0
 partial-json-parser==0.2.1.1.post5
-pillow==11.2.1
+pillow==12.2.0
 prometheus-fastapi-instrumentator==7.1.0
 prometheus_client==0.21.1
 propcache==0.3.1
@@ -100,9 +100,9 @@ pycountry==24.6.1
 pydantic==2.11.3
 pydantic_core==2.33.1
 Pygments==2.19.1
-python-dotenv==1.1.0
+python-dotenv==1.2.2
 python-json-logger==3.3.0
-python-multipart==0.0.20
+python-multipart==0.0.27
 PyYAML==6.0.2
 pyzmq==26.4.0
 ray==2.43.0
@@ -135,7 +135,7 @@ typing_extensions==4.13.2
 urllib3==2.4.0
 uvicorn==0.34.2
 uvloop==0.21.0
-vllm==0.8.4
+vllm==0.20.0
 watchfiles==1.0.5
 websockets==15.0.1
 wheel==0.45.1
