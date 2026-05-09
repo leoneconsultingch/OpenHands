@@ -254,7 +254,7 @@ bashlex = "^0.18"
 
 # Explicitly pinned packages for latest versions
 pypdf = "^6.0.0"
-pillow = "^11.3.0"
+pillow = ">=11.3,<13.0"
 starlette = "^0.48.0"
 urllib3 = "^2.6.3"
 requests = "^2.32.5"
